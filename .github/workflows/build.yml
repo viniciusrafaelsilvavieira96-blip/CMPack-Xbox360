@@ -65,3 +65,10 @@ jobs:
         run: |
           file build/CMPackXbox360
           readelf -h build/CMPackXbox360
+
+
+      - name: Validate XEX
+        run: |
+          ls -lh build/CMPackXbox360.xex
+          file build/CMPackXbox360.xex
+          xxd -l 32 build/CMPackXbox360.xex
