@@ -54,3 +54,8 @@ jobs:
         with:
           name: CMPackXbox360
           path: build/*.xex
+
+      - name: List build output
+        run: |
+          echo "Arquivos gerados:"
+          find build -type f -print
