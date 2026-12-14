@@ -59,3 +59,9 @@ jobs:
         run: |
           echo "Arquivos gerados:"
           find build -type f -print
+
+
+      - name: Inspect executable
+        run: |
+          file build/CMPackXbox360
+          readelf -h build/CMPackXbox360
